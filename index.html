@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="normalize.css">
+    <link rel="stylesheet" href="styles.css">
+    <title>Document</title>
+</head>
+<body>
+<!-- menu responsive flex-->
+<div class="main-header">
+    <div class="main-header__container">
+        <!-- logo -->
+            <div class="main-header__logo">
+                calendario de eventos
+            </div>
+            <!--menu hamburguesa: toggle menu-->
+            <button class="main-header__toggle" id="menu-toggle">
+                <div class="main-header__bar"></div>
+                <div class="main-header__bar"></div>
+                <div class="main-header__bar"></div>
+            </button>
+            <!--menu de opciones: se muestra en breakpoints > 500px-->
+            <div class="main-nav" id="main-nav">
+                <ul class="main-nav__list">
+                    <li class="main-nav__item">
+                        <a href="#" class="main-nav__link">
+                        <img width="19" src="https://static.vecteezy.com/system/resources/thumbnails/009/652/218/small/magnifying-glass-icon-isolated-on-white-background-search-illustration-vector.jpg" alt="">
+                            Buscar
+                        </a>
+
+                    </li>
+                    <li class="main-nav__item">
+                        <a href="#" class="main-nav__link">
+                            <img width="19" src="data:image/png;base64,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" alt="">
+                            Ayuda
+                        </a>   
+                    </li>
+                    <li class="main-nav__item">
+                        <a href="#" class="main-nav__link">
+                            <img width="16" height="15" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFwAAABcCAMAAADUMSJqAAAAY1BMVEX///8AAADNzc329vbFxcX5+fmhoaE9PT2cnJy+vr7g4OBra2uzs7PQ0NAFBQXJycnt7e0rKyt+fn5zc3MYGBgTExPX19fn5+erq6tkZGRFRUU2NjaIiIhWVlaPj48hISFNTU27RWdXAAAEX0lEQVRoge1ZaROiMAy1IpdyWZRDEPj/v3JJodCUUqrCzM7svi9ylGeaq2l6Ov3HLwjPE7K9uSkR4OzLbT1F8te+5InITZ7WruRxT9nElx4xKCjfldzpGa/Dpd9f+ruSpz3jqIscJrEruUtINV7aPfntByprYbCesOTXXX+z/cUaeq0W+Ak4S81vQEU2fl8YmwEsRkokCjhLwG/AuChIrZKYGtkffTnGkpFQ+U89wjHALsbcoh6G4E/4TY7f1dMHm7Iz7rcfwU81enZWPwhp5zFw14zvcnfgfRuw+2PqSDr2Ddi1qNhlNw96DQ+AKhguE+asG5oZ5GaXDvusLBRzDniKCVL267Gn3YbsXO5BGfc5U72dqzgu89z5Xcs9x9Wy2+0kN8MgF7l7igjJ69FHhGAFvd9XJQftigvBBQQLVgbbjiwpPHBXyUMixUfSFKuD++BpqJh7MyJGwxINQT73GdqtdFnhAPkEVKsUwNUwjpcA+5Crfgyzkq0fo4LNY04L8Kdya9ASJfbiFbB1fs39VsGCNtke5xuOE5Ebmyrdcin1J9RopKc2jR069HajTqgwd22SzRmJMkNchWKRLjzO0mYVAY5CCjslCKksvWeo8/tconBkvAy98zT8lMpoy8gTT+elxs+M7+FliW0nmfdgt2c8xqyCpIsIZdkuElw/iOTsOeQNfdmeX5w0kgPUBp24yPETWHSeWIReYS0tYkWAWElPW3Fz4fhMVdkO2FP0pOFfu9SJE2HtohHyBaQ7mG+0kCeJ5BwYIoonVT2P7u8Y0VB1qgkWMRl0rUjPl6TBG0hVNn4mywgh9Vhys8pokZqTMKjLUbvcm4C8uaqLYJiVp3rhkbUF07o2EnmsHKcoaTkyje/FEvla7KISVESyUPqMiyH5rY955apn39d3L38F+S5q0RlUWTB8YlDq58rZf+6Kdu5TiRzQpcVZTpsfBVF+dtKO4CDKxLBtO6x+4/AvXg+RZwoO54U6HsiAXyWu6CWaw8r9puSvfku5fYbKVanECgP6/GGxqINMX2YetswBQHeHLdCHlhbHFkXQWzmsnDu0EGWbhC9K6HR72NBb+ar4N9iOsP3cx609tm3ZdsXKdIYYN1WSkFEb210CVEQb2+N4GdiGyBRhi8GazV82sMGDtR1k8MLuO+6hVaTZHhfywpDXumlYTSo6CFtAVnfoluyF4GCPNfe1HNm52fZ4TTGMfM5t9rg06dtQ5ZwN3jpy3EC7CFlQ10CbsuFrI/wYe8cuhyxIC5niJLb+xkGz3NrQvoyyZ+3EODYthaVgKE1Y03KYHnT/tuSeZH8PHcv36Dis3SqEbSu0WxMmMHFM2q1io1jwqlR0UalRPCnOJN2NhnRFE6L9xVnywKtrzD3KjleLi/gtaqYzNMbcPfvdlepXdMIinLxwhFX7w+kO2TgQOX3R0JtQzUuBrc9PX+DQQ6hDj8/AXQ47+MNHltG+R5YWaprsfNh66DHxsQfc/xj+ANObMsamY8kdAAAAAElFTkSuQmCC" alt="">
+                            configuracion 
+                        </a>
+                    </li>
+                </ul>
+            </div>
+    </div>
+
+</div>
+
+
+
+
+
+    <div class="container">
+        <div class="month">
+            <h2 class="month__name">
+                Junio
+            </h2>
+        </div>
+    <div class="days">
+            <div class="days_item">lunes</div>
+            <div class="days_item">martes</div>
+            <div class="days_item">miercoles</div>
+            <div class="days_item">jueves</div>
+            <div class="days_item">viernes</div>
+            <div class="days_item">sabado</div>
+            <div class="days_item">domingo</div>
+    </div>
+    <div class="schedule">
+        <div class="schedule__day">1
+            <p class="p">Cumpleaños
+                de Dayana
+            </p>
+        </div>
+        <div class="schedule__day">2</div>
+        <div class="schedule__day">3</div>
+        <div class="schedule__day">4</div>
+        <div class="schedule__day">5</div>
+        <div class="schedule__day">6</div>
+        <div class="schedule__day">7</div>
+        <div class="schedule__day">8</div>
+        <div class="schedule__day">9</div>
+        <div class="schedule__day">10</div>
+        <div class="schedule__day">11</div>
+        <div class="schedule__day">12</div>
+        <div class="schedule__day">13</div>
+        <div class="schedule__day">14</div>
+        <div class="schedule__day">15</div>
+        <div class="schedule__day">16</div>
+        <div class="schedule__day">17</div>
+        <div class="schedule__day">18</div>
+        <div class="schedule__day">19</div>
+        <div class="schedule__day">20
+            <p class="p">
+                Torneo relampago baschestic 
+            </p>
+        </div>
+        <div class="schedule__day">21</div>
+        <div class="schedule__day">22</div>
+        <div class="schedule__day">23</div>
+        <div class="schedule__day">24
+            <p class="p">
+                15 años de prima jasbledy
+            </p>
+        </div>
+        <div class="schedule__day">25</div>
+        <div class="schedule__day">26</div>
+        <div class="schedule__day">27</div>
+        <div class="schedule__day">28</div>
+        <div class="schedule__day">29</div>
+        <div class="schedule__day">30
+            <p class="p">
+               Nacional santa marta
+            </p>
+        </div>
+    </div>
+    </div>
+    <!-- script para controlar el link-->
+<script>
+        const menuToggle = document.getElementById('menu-toggle');
+        const mainNav = document.getElementById('main-nav');
+
+        menuToggle.addEventListener('click'  , ()=>{
+            mainNav.classList.toggle('main-nav__open');
+        })
+
+
+
+    </script>
+
+
+     </script>
+</body>
+</html>
